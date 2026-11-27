@@ -213,7 +213,7 @@
                 
                 <!-- Card 1: Total Accounts -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/total_account/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_total_account2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="total_account.jpg" alt="Accounts Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3 id="accountCount">$40,350,000.00</h3>
                         <p>Total Accounts</p>
@@ -223,7 +223,7 @@
 
                 <!-- Card 2: Total Deposits -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/deposit/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_deposit2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="total_deposit.jpg" alt="Deposits Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3 id="depositTotal">$3,025,000,000.00</h3>
                         <p>Total Deposits</p>
@@ -233,7 +233,7 @@
 
                 <!-- Card 3: Transaction Volumes -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/transaction/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_transaction2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="transaction_volumn.jpg" alt="Transactions Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3 id="txCount">$123,010,000.00</h3>
                         <p>Transactions Processed</p>
@@ -243,7 +243,7 @@
 
                 <!-- Card 4: QR Code Scanner -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/bank_scan_upload_qr/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_scan_upload_qr2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="qr.jpg" alt="QR Scanner Icon" class="card-icon" style="width:150px; height:150px; object-fit: cover; border-radius: 50%;">
                         <h3>QR Code</h3>
                         <p>QR Scanner & Upload</p>
@@ -253,7 +253,7 @@
 
                 <!-- Card 5: Legend Cinema Portal -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/cinema/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_cinema2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="cinema.jpg" alt="Cinema Icon" class="card-icon" style="width:150px; height:150px; object-fit: cover; border-radius: 50%;">
                         <h3>Cinema</h3>
                         <p>Legend Booking & Pay</p>
@@ -263,7 +263,7 @@
 
                 <!-- Card 6: Withdrawal -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/withdrawal_bank/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_withdrawal2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="withdrawal.jpg" alt="Withdrawal Icon" class="card-icon" style="width:150px; height:150px; object-fit: cover; border-radius: 50%;">
                         <h3>Withdrawal</h3>
                         <p>Secure Withdrawal</p>
@@ -273,7 +273,7 @@
 
                 <!-- Card 7: Cryptocurrency Market Overview -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/cryptocurrency/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_cryptocurrency2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="cryptocurrency.jpg" alt="Crypto Exchange Icon" class="card-icon" style="width:150px; height:150px; object-fit: cover; border-radius: 12px;">
                         <h3 style="color: #f0b90b;">Live Markets</h3>
                         <p>Crypto Exchange Overview</p>
@@ -283,7 +283,7 @@
 
                 <!-- Card 8: Casino 2 Overview -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/casino2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_casino2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="casino_2.jpg" alt="Casino 2 Icon" class="card-icon" style="width:150px; height:150px; object-fit: cover; border-radius: 12px;">
                         <h3 style="color: #f0b90b;">Casino 2</h3>
                         <p>Casino 2</p>
@@ -303,7 +303,7 @@
 
                 <!-- Card 10: Global Currency Calculator -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/calculator/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_calculator2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="calculator.jpg" alt="Calculator Icon" class="card-icon" style="width:150px; height:150px; object-fit: cover; border-radius: 50%;">
                         <h3>Calculator</h3>
                         <p>Global Rate Converter</p>
@@ -314,7 +314,7 @@
 
                 <!-- Card 11: System Phases -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/total_phase/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_total_phase2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="system_phase.jpg" alt="Phases Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3>21</h3>
                         <p>Total Phases</p>
@@ -324,7 +324,7 @@
 
                 <!-- Card 12: Financial Compliance -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/financial_compliance/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_financial_compliance2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="financial_complaint.jpg" alt="Compliance Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3>ISO 20022</h3>
                         <p>Compliance Status</p>
@@ -334,7 +334,7 @@
 
                 <!-- Card 13: Interbank Network -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/interbank_network/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_interbank_network2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="interbank_network.jpg" alt="Bakong Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3>Bakong</h3>
                         <p>Connected Gateways</p>
@@ -344,7 +344,7 @@
 
                 <!-- Card 14: Security Architecture -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/security_architecture/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_security_architecture2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="security_architecture.jpg" alt="SOC Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3>SOC</h3>
                         <p>Monitoring Nodes</p>
@@ -354,7 +354,7 @@
 
                 <!-- Card 15: Pending Clearings -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/pending_clearing/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_pending_clearing2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="pending_clearing.jpg" alt="Clearing Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3>0</h3>
                         <p>Pending Clearings</p>
@@ -364,7 +364,7 @@
 
                 <!-- Card 16: Active Audits -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/active_audit/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_active_audit2/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="active_audit.jpg" alt="Audits Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3>Passed</h3>
                         <p>System Audits</p>
